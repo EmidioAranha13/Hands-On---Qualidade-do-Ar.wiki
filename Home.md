@@ -4,7 +4,7 @@ Projeto de detecção de qualidade do ar utilizando o sensor Laser Nova PM senso
 
 Equipe:
 
-Antônio Fernandes 
+Antônio Fernandes \n
 Cristiano Coimbra
 
 Emídio Aranha 
