@@ -8,6 +8,8 @@ Projeto de detecção de qualidade do ar utilizando o sensor Laser Nova PM senso
 
 [2.0 Criação do Protótipo e Firmware](https://github.com/EmidioAranha13/Hands-On---Qualidade-do-Ar/wiki/2.0-Cria%C3%A7%C3%A3o-do-Prot%C3%B3tipo-e-Firmware)
 
+[3.0 Criação do Driver](https://github.com/EmidioAranha13/Hands-On---Qualidade-do-Ar/wiki/3.0-Cria%C3%A7%C3%A3o-do-Driver)
+
 [4.0 Sensors HAL](https://github.com/EmidioAranha13/Hands-On---Qualidade-do-Ar/wiki/4.0-Sensors-HAL)
 
 
